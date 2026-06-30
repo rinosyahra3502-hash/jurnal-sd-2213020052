@@ -1,3 +1,13 @@
+# Environment
 .env
+
+# Python Cache
 __pycache__/
+*.pyc
+
+# Log
 *.log
+
+# Virtual Environment
+venv/
+.env/
