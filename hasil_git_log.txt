@@ -1,0 +1,5 @@
+commit 2b7746e29da0ed475d99642088780bb0dc322af6 (HEAD -> master)
+Author: Rino Syahra Prasetiyo <rinosyahra3502@gmail.com>
+Date:   Mon Apr 27 22:57:20 2026 +0700
+
+    Catatan: Menentukan peran dalam tim
