@@ -1,0 +1,22 @@
+/* Simulasi Style Dashboard */
+
+body{
+    background-color:#F5F5F5;
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    color:#1E3A8A;
+}
+
+.card{
+    background:#FFFFFF;
+    border:1px solid #CCCCCC;
+    padding:10px;
+    margin:10px;
+}
+
+.button{
+    background:#2563EB;
+    color:white;
+}
