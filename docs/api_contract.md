@@ -1,117 +1,56 @@
 # API Contract
 
-Dokumen ini berisi daftar endpoint utama yang digunakan pada aplikasi Sistem Klinik.
+## 1. GET /api/v1/profile
+Mengambil data profil pengguna.
 
----
-
-# 1. User Profile
-
-## Endpoint
-
-GET /api/v1/profile
-
-### Response Body
+### Response
 
 ```json
 {
-    "id": 1,
-    "username": "rino",
-    "email": "rino@gmail.com",
-    "avatar_url": "https://image.com/avatar.png"
+  "id": 1,
+  "username": "rino",
+  "email": "rino@gmail.com",
+  "avatar_url": "https://image.com/avatar.png"
 }
 ```
 
 ---
 
-# 2. Login
+## 2. POST /api/v1/login
 
-## Endpoint
-
-POST /api/v1/login
-
-### Request Body
+### Request
 
 ```json
 {
-    "username": "rino",
-    "password": "123456"
+  "username": "rino",
+  "password": "123456"
 }
 ```
 
-### Response Body
+### Response
 
 ```json
 {
-    "status": "success",
-    "message": "Login berhasil",
-    "token": "eyJhbGciOiJIUzI1NiJ9"
+  "status": "success",
+  "message": "Login berhasil",
+  "token": "eyJhbGciOiJIUzI1NiJ9"
 }
 ```
 
 ---
 
-# 3. Data Pasien
+## 3. GET /api/v1/patients
 
-## Endpoint
-
-GET /api/v1/patients
-
-### Response Body
-
-```json
-[
-    {
-        "id":1,
-        "nama":"Budi",
-        "alamat":"Jakarta"
-    }
-]
-```
+Mengambil seluruh data pasien.
 
 ---
 
-# 4. Tambah Pasien
+## 4. POST /api/v1/patients
 
-## Endpoint
-
-POST /api/v1/patients
-
-### Request Body
-
-```json
-{
-    "nama":"Andi",
-    "alamat":"Bandung",
-    "no_hp":"08123456789"
-}
-```
-
-### Response Body
-
-```json
-{
-    "status":"success",
-    "message":"Data pasien berhasil ditambahkan"
-}
-```
+Menambahkan data pasien baru.
 
 ---
 
-# 5. Rekam Medis
+## 5. GET /api/v1/medical-records
 
-## Endpoint
-
-GET /api/v1/medical-records
-
-### Response Body
-
-```json
-[
-    {
-        "id":1,
-        "pasien_id":1,
-        "diagnosa":"Demam",
-        "tanggal":"2026-07-01"
-    }
-]
-```
+Mengambil data rekam medis.
