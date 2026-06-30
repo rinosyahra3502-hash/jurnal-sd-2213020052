@@ -1,0 +1,18 @@
+FROM python:3.9-slim
+
+WORKDIR /app
+
+# Environment aplikasi
+ENV APP_USER="Developer"
+ENV APP_ENV="development"
+
+# Environment database
+ENV DB_HOST="localhost"
+ENV DB_PORT="3306"
+ENV DB_NAME="sistem_klinik"
+ENV DB_USER="root"
+ENV DB_PASSWORD=""
+
+COPY . .
+
+CMD ["python", "project-mvc/app.py"]
