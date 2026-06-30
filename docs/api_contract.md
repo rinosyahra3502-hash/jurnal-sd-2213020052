@@ -1,90 +1,117 @@
-\# API Contract
+# API Contract
 
+Dokumen ini berisi daftar endpoint utama yang digunakan pada aplikasi Sistem Klinik.
 
+---
 
-\## 1. User Profile
+# 1. User Profile
 
-
-
-\*\*Endpoint\*\*
-
-
+## Endpoint
 
 GET /api/v1/profile
 
-
-
-\*\*Response Body\*\*
-
-
+### Response Body
 
 ```json
-
 {
-
-&#x20;   "id": 1,
-
-&#x20;   "username": "rino",
-
-&#x20;   "email": "rino@gmail.com",
-
-&#x20;   "avatar\_url": "https://image.com/avatar.png"
-
+    "id": 1,
+    "username": "rino",
+    "email": "rino@gmail.com",
+    "avatar_url": "https://image.com/avatar.png"
 }
-
 ```
 
+---
 
+# 2. Login
 
-\---
-
-
-
-\## 2. Login
-
-
-
-\*\*Endpoint\*\*
-
-
+## Endpoint
 
 POST /api/v1/login
 
-
-
-\*\*Request Body\*\*
-
-
+### Request Body
 
 ```json
-
 {
-
-&#x20;   "username": "rino",
-
-&#x20;   "password": "123456"
-
+    "username": "rino",
+    "password": "123456"
 }
-
 ```
 
-
-
-\*\*Response Body\*\*
-
-
+### Response Body
 
 ```json
-
 {
-
-&#x20;   "status": "success",
-
-&#x20;   "message": "Login berhasil",
-
-&#x20;   "token": "eyJhbGciOiJIUzI1NiJ9"
-
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJhbGciOiJIUzI1NiJ9"
 }
-
 ```
 
+---
+
+# 3. Data Pasien
+
+## Endpoint
+
+GET /api/v1/patients
+
+### Response Body
+
+```json
+[
+    {
+        "id":1,
+        "nama":"Budi",
+        "alamat":"Jakarta"
+    }
+]
+```
+
+---
+
+# 4. Tambah Pasien
+
+## Endpoint
+
+POST /api/v1/patients
+
+### Request Body
+
+```json
+{
+    "nama":"Andi",
+    "alamat":"Bandung",
+    "no_hp":"08123456789"
+}
+```
+
+### Response Body
+
+```json
+{
+    "status":"success",
+    "message":"Data pasien berhasil ditambahkan"
+}
+```
+
+---
+
+# 5. Rekam Medis
+
+## Endpoint
+
+GET /api/v1/medical-records
+
+### Response Body
+
+```json
+[
+    {
+        "id":1,
+        "pasien_id":1,
+        "diagnosa":"Demam",
+        "tanggal":"2026-07-01"
+    }
+]
+```

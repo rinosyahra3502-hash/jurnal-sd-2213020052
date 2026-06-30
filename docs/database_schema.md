@@ -2,7 +2,19 @@
 
 
 
+Dokumen ini menjelaskan struktur tabel utama yang digunakan pada aplikasi Sistem Klinik.
+
+
+
+\---
+
+
+
 \## Tabel Users
+
+
+
+Digunakan untuk menyimpan data akun pengguna sistem.
 
 
 
@@ -14,7 +26,7 @@
 
 | username | VARCHAR(100) | Username pengguna |
 
-| password | VARCHAR(255) | Password |
+| password | VARCHAR(255) | Password terenkripsi |
 
 | email | VARCHAR(100) | Email pengguna |
 
@@ -28,6 +40,10 @@
 
 
 
+Digunakan untuk menyimpan data pasien.
+
+
+
 | Field | Tipe Data | Keterangan |
 
 |--------|-----------|------------|
@@ -36,9 +52,9 @@
 
 | nama | VARCHAR(100) | Nama pasien |
 
-| alamat | TEXT | Alamat |
+| alamat | TEXT | Alamat pasien |
 
-| no\_hp | VARCHAR(20) | Nomor HP |
+| no\_hp | VARCHAR(20) | Nomor telepon pasien |
 
 
 
@@ -50,15 +66,35 @@
 
 
 
+Digunakan untuk menyimpan hasil pemeriksaan pasien.
+
+
+
 | Field | Tipe Data | Keterangan |
 
 |--------|-----------|------------|
 
 | id | INT | Primary Key |
 
-| pasien\_id | INT | Foreign Key |
+| pasien\_id | INT | Foreign Key ke tabel pasien |
 
 | diagnosa | TEXT | Hasil diagnosa |
 
 | tanggal | DATE | Tanggal pemeriksaan |
+
+
+
+\---
+
+
+
+\## Relasi Antar Tabel
+
+
+
+\- Satu pasien dapat memiliki banyak rekam medis.
+
+\- Rekam medis berhubungan dengan data pasien melalui field \*\*pasien\_id\*\*.
+
+\- Data pengguna digunakan sebagai akun administrator yang mengelola sistem.
 
